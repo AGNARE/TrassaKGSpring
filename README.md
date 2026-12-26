@@ -1,3 +1,28 @@
+# TrassaKG — Ride-Sharing Backend
+
+TrassaKG is a Java-based backend for a ride-sharing mobile application focused on connecting drivers and passengers in Kyrgyzstan. This repository contains the server-side application and REST API; the companion mobile client is built with Flutter.
+
+### Key features
+- User profiles, trip creation and search, seat booking and reviews.
+- Authentication and authorization with JWT access and refresh tokens.
+- Real-time chat using WebSocket/STOMP and push notifications using Firebase.
+- Persistent data storage, database migrations and OpenAPI documentation.
+
+### Technology stack
+| Layer | Technologies |
+| --- | --- |
+| Backend | Java 21, Spring Boot 3.3.1, Spring Data JPA |
+| Security | Spring Security, JWT |
+| Database | PostgreSQL, Flyway |
+| Real-time & notifications | Spring WebSocket, STOMP, Firebase Admin SDK |
+| API & tooling | REST, Swagger UI / OpenAPI, Gradle, Docker |
+
+**Project status:** backend prototype. No production deployment is claimed.
+
+---
+
+## Detailed technical documentation (Russian)
+
 # TrassaKG Backend (Spring Boot)
 
 Это репозиторий бэкенда для мобильного приложения TrassaKG, платформы для поиска попутников (ridesharing) в Кыргызстане. Бэкенд разработан с использованием Spring Boot и Java, предоставляя RESTful API для взаимодействия с мобильным клиентом на Flutter.
